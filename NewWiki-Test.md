@@ -1,6 +1,6 @@
-====== Buildbot and the test farm ======
+# Buildbot and the test farm
 
-===== Brief introduction =====
+## Brief introduction
 
 How to maintain code integrity despite numerous modifications (including bug insertion) ?
 This is addressed by maintaining a test suite, combining reference input files and corresponding output files,
