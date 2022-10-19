@@ -1,6 +1,7 @@
- ====== Buildbot slave matrix ======
+#### Buildbot slave matrix ======
 
 The current reference slave is "alps", with reference [builder](builder) "alps_gnu_9.3_openmpi".
+
 
  | Name     | Hardware                                              |                                         |           |         | Software        |                                                       |                             |                             |                      | Support                           |                          | 
  | ----     | --------                                              |                                         |           |         | --------        |                                                       |                             |                             |                      | -------                           |                          | 
@@ -17,16 +18,3 @@ The current reference slave is "alps", with reference [builder](builder) "alps_g
  | ubu      | Xeon\\ E5-2670v3                                      | 2x12 (`<color #22b14c>`48`</color>`)        | 2.3       | 32      | Ubuntu 16.04LTS | gcc5.3/9.3\\ ifort15/16/17                            | mpich3-3.2                  | mkl11.2                     | py37 conda           | `<color #ed1c24>`4/15 5Yrs`</color>`  | HP DL360 G9\\ CZ20230JW5 | 
 
 *\\ #cores = # of Cores (**hardware** term that describes the number of independent central processing units)\\   `<color #22b14c>`#THD`</color>`  = # of Threads (**software** term for the basic ordered sequence of instructions that can be passed through or processed by a single CPU core)
-
-/* Archives slaves
-
-* paon ProLiant DL380 G6  CZ30505SCJ
-*Caption : VM = VirtualMachine under Proxmox 3.x, PB = Produit Blanc
-*|  cronos  |  2 Opteron 6276  |  32  |  2.3  |  48  |  CentOS 7.8  |  gcc7.4  |  openmpi-3.1.3  |  mkl 2018  | py37 |  `<color #ed1c24>`2/12 5Yrs`</color>`  | HP DL165 G7\\ CZ32057RYY  |
-*|  cronos2  |  2 Opteron 6276  |  32  |  2.3  |  128  |  CentOS 7.7  |  gcc6.5/7.4 ifort19.1  |  openmpi-3.1.3 mpich 3.3.1  |  mkl 2018/2020  | py37 conda |  `<color #ed1c24>`10/14 4Yrs`</color>`  | HP DL165 G7\\ CZ3332L620  |
-*|  ibm8  |  2 Power8  |  4  |  3.0  |  16  |  AIX 7.2  |  xlf 15.1  |  |  essl  | py27 |  `<color #ed1c24>`05/16 3Yrs`</color>`  |  IBM Power S824  |
-*|  inca  |  AMD 6276  |  12  | |  10  |  CentOS 6.9  |  gcc6.3  |  openmpi-2.1  | |  Py3K  |  `<color #ed1c24>`27/10/14 4Yrs`</color>`  | VM on oban  |
-*|buda|2 Xeon X5550 +GPU Tesla 4*C1060|8|2.67|12|CentOS 6.10|gcc4.7/4.9 ifort14|openmpi-1.6 mpich-3.1|atlas3.10 Magma1.5 GSL1.14|CUDA 5.5/6.5|10/09 4Yrs|S3S Supermicro|
-*
-*|tikal|2 Xeon X5570|8|2.93|12|Slinux 6.10|gcc4.9/5.4 ifort15|openmpi-1.8 mpich-3.1|mkl10.3 mkl11.1| | 10/11 *5Yrs | DELL T5500 |
-*/
