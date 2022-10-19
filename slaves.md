@@ -1,6 +1,6 @@
 #### Buildbot slave matrix
 
-The current reference slave is "alps", with reference [builder](builder) "alps_gnu_9.3_openmpi".
+The current reference slave is "alps", with reference [Builder matrix](builder) "alps_gnu_9.3_openmpi".
 
  | Name  | CPU/GPU | #cores/THD | freq(Ghz) | RAM(Gb) | OS | compilers | MPI | MATH | misc | purchase | S/N |
  | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
