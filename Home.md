@@ -21,11 +21,11 @@ Buildbot is the software used to launch and analyze the automatic tests of ABINI
     *  [Additional notes]()
 
   * **Operations**
-     *   [[https://buildbot.abinit.org/waterfall?reload=100|The ABINIT waterfall on the ETSF test farm]].
-     *   [[https://bbportal.abinit.org/#/status|Nightly builds Status]] ( <color #ed1c24>restricted access</color> )
+     * [The ABINIT waterfall on the ETSF test farm](https://buildbot.abinit.org/waterfall?reload=100)
+     * [Nightly builds Status](https://bbportal.abinit.org/#/status] (restricted access)
 
 ### Particulars
-  *  [[bb:misc|Particulars of the use of buildbot]] in the ABINIT environment (e.g. how to trigger the tests, how to handle failures, how to access directly the test farm)
-  * [[https://docs.abinit.org/developers/developers_howto/#how-to-add-a-new-test-in-the-test-suite|How to add a new test]].
+  *  [Particulars of the use of buildbot](bb:misc) in the ABINIT environment (e.g. how to trigger the tests, how to handle failures, how to access directly the test farm.
+  * [How to add a new test](https://docs.abinit.org/developers/developers_howto/#how-to-add-a-new-test-in-the-test-suite)
 
 
