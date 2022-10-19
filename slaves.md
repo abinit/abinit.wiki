@@ -1,12 +1,10 @@
-#### Buildbot slave matrix ======
+#### Buildbot slave matrix
 
 The current reference slave is "alps", with reference [builder](builder) "alps_gnu_9.3_openmpi".
 
-
- | Name     | Hardware                                              |                                         |           |         | Software        |                                                       |                             |                             |                      | Support                           |                          | 
- | ----     | --------                                              |                                         |           |         | --------        |                                                       |                             |                             |                      | -------                           |                          | 
- | :::      | CPU type\\ `<color #ed1c24>`GPU type`</color>`            | #cores\\ (`<color #22b14c>`#THD`</color>`)* | freq(Ghz) | RAM(Gb) | OS              | compiler                                              | MPI                         | MATH                        | misc                 | purchase                          | S/N                      | 
- | abiref   | Xeon\\ E5-2670v3                                      | 2x12 (`<color #22b14c>`48`</color>`)        | 2.3       | 32      | CentOS 7.9      | gcc7.4/9.5                                            | openmpi-4.0.4\\ mpich-4.0.2 | OpenBLAS                    | ref\\ py36 ve        | `<color #ed1c24>`4/15 5Yrs`</color>`  | HP DL360 G9\\ CZJ520082T | 
+ | Name  | CPU/GPU | #cores | RAM(Gb) | OS | compilers | MPI | MATH | misc | purchase | S/N |
+ | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+  | abiref   | Xeon\\ E5-2670v3                                      | 2x12 (`<color #22b14c>`48`</color>`)        | 2.3       | 32      | CentOS 7.9      | gcc7.4/9.5                                            | openmpi-4.0.4\\ mpich-4.0.2 | OpenBLAS                    | ref\\ py36 ve        | _4/15 5Yrs_ | HP DL360 G9\\ CZJ520082T | 
  | alps     | Xeon\\ Gold 6230                                      | 2x20 (`<color #22b14c>`80`</color>`)        | 2.1       | 64      | CentOS 8.3      | gcc8.3/9.3/10.2 ifort-19.1.3\\ NAG-7.1\\ intel oneAPI | mpich-3.3\\ openmpi-4.0.5   | OpenBLAS\\ mkl_2020\\  ELPA | py36                 | 6/20 3Yrs                         | HP DL360G10\\ CZ20190LT4 | 
  | atlas    | Xeon\\ E5-2623v4                                      | 2x4 (`<color #22b14c>`16`</color>`)         | 2.6       | 64      | CentOS 7.9      | gcc7.4/9.2 ifort18/19.1                               | openmpi-3.1.3\\ mpich-3.3.2 | OpenBLAS mkl2018            | py37 ve              | `<color #ed1c24>`2017`</color>`       | Supermicro               | 
  | bob      | Xeon\\ E5-2603v3                                      | 2x6 (`<color #22b14c>`12`</color>`)         | 1.6       | 16      | Fedora 23       | gcc5.3\\ gcc7.5                                       |                             | atlas 3.10                  | py37 conda           | `<color #ed1c24>`4/16 4Yrs`</color>`  | Dell R430 PowerEdge      | 
