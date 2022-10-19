@@ -17,8 +17,8 @@ Buildbot is the software used to launch and analyze the automatic tests of ABINI
 
   * **Configurations**   
     *  [Slave matrix](slaves)
-    *  [Builder matrix] (Builders)
-    *  [[bb:addnotes|Additional notes]]
+    *  [Builder matrix](uilder)
+    *  [Additional notes]()
 
   * **Operations**
      *   [[https://buildbot.abinit.org/waterfall?reload=100|The ABINIT waterfall on the ETSF test farm]].
